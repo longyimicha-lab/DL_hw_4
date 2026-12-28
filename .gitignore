@@ -1,0 +1,14 @@
+.venv*/
+venv/
+models/
+hf_cache/
+.cache/
+logs/
+__pycache__/
+*.pyc
+*.safetensors
+*.bin
+*.pt
+*.pth
+.env
+.env.*

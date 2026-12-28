@@ -1,0 +1,4 @@
+qwen-agent[gui]==0.0.34
+gradio==5.23.1
+json5
+soundfile==0.14.0
